@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?><androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp"
+    tools:context=".MainActivity">
+
+    <!-- EditText for displaying input and results -->
+    <EditText
+        android:id="@+id/tvInput"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:gravity="end|bottom"
+        android:padding="16dp"
+        android:text="0"
+        android:textSize="60sp"
+        android:inputType="none"
+        android:background="@android:color/transparent"
+        app:layout_constraintBottom_toTopOf="@id/guideline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.33" />
+
+<!--     Using a TableLayout for the button grid -->
+    <TableLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:stretchColumns="*"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guideline">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <Button
+                android:id="@+id/btnAC"
+                style="@style/CalculatorButton"
+                android:text="AC" />
+
+            <Button
+                android:id="@+id/btnParentheses"
+                style="@style/CalculatorButton"
+                android:text="()" />
+
+            <Button
+                android:id="@+id/btnPercent"
+                style="@style/CalculatorButton"
+                android:text="%" />
+
+            <Button
+                android:id="@+id/btnDivide"
+                style="@style/CalculatorButton"
+                android:text="/" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <Button
+                android:id="@+id/btnSeven"
+                style="@style/CalculatorButton"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/btnEight"
+                style="@style/CalculatorButton"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/btnNine"
+                style="@style/CalculatorButton"
+                android:text="9" />
+
+            <Button
+                android:id="@+id/btnMultiply"
+                style="@style/CalculatorButton"
+                android:text="*" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <Button
+                android:id="@+id/btnFour"
+                style="@style/CalculatorButton"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/btnFive"
+                style="@style/CalculatorButton"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/btnSix"
+                style="@style/CalculatorButton"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/btnSubtract"
+                style="@style/CalculatorButton"
+                android:text="-" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <Button
+                android:id="@+id/btnOne"
+                style="@style/CalculatorButton"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/btnTwo"
+                style="@style/CalculatorButton"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/btnThree"
+                style="@style/CalculatorButton"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/btnAdd"
+                style="@style/CalculatorButton"
+                android:text="+" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <Button
+                android:id="@+id/btnZero"
+                style="@style/CalculatorButton"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnDot"
+                style="@style/CalculatorButton"
+                android:text="." />
+
+            <Button
+                android:id="@+id/btnBackspace"
+                style="@style/CalculatorButton"
+                android:text="⌫" />
+
+            <Button
+                android:id="@+id/btnEquals"
+                style="@style/CalculatorButton"
+                android:text="=" />
+        </TableRow>
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
